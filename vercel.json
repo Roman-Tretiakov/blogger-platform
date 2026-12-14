@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "name": "blogger-platform",
+  "version": 2,
+  "name": "blogger-platform-be",
   "builds": [
     {
       "src": "src/index.ts",
