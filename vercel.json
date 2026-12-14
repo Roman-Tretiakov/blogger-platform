@@ -9,8 +9,13 @@
   ],
   "routes": [
     {
-      "src": "/(.*)",
+      "src": "/api-docs/(.*)",
       "dest": "src/index.ts"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "src/index.ts",
+      "methods": ["GET", "POST", "PUT", "PATCH", "DELETE"]
     }
   ]
 }
